@@ -2,19 +2,19 @@
   "523db75f-fce0-4d41-8677-a1968c682f71": {
     "lowest_price_seen": 240.0,
     "last_notified_price": 240.0,
-    "last_checked_at": "2026-12-08T02:44:28.807951+00:00",
+    "last_checked_at": "2026-12-11T06:20:13.931832+00:00",
     "last_notified_at": "2026-11-24T00:31:53.806631+00:00"
   },
   "4083896e-d9d6-4721-8159-9f01823598ba": {
     "lowest_price_seen": 1188.0,
     "last_notified_price": 1203.0,
-    "last_checked_at": "2026-11-14T18:37:44.627185+00:00",
+    "last_checked_at": "2026-12-11T06:20:31.036573+00:00",
     "last_notified_at": null
   },
   "5be9fa5f-6b46-48c0-9150-901ad8956ad7": {
     "lowest_price_seen": 1300.0,
     "last_notified_price": 1300.0,
-    "last_checked_at": "2026-12-08T02:44:38.486226+00:00",
+    "last_checked_at": "2026-12-11T06:20:22.720009+00:00",
     "last_notified_at": "2026-12-08T02:44:38.674825+00:00"
   }
 }
